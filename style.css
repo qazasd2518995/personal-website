@@ -665,36 +665,167 @@ body {
 
 /* Responsive Design */
 @media (max-width: 768px) {
+    .container {
+        padding: 0 1rem;
+    }
+
     .nav-menu {
         display: none;
     }
 
-    .hero-info h1 {
-        font-size: 2.5rem;
+    .logo {
+        font-size: 0.9rem;
     }
 
-    .typing-effect {
-        font-size: 1rem;
+    /* Hero Section Mobile */
+    .hero {
+        padding: 3rem 0;
+        min-height: auto;
     }
 
-    .grid {
-        grid-template-columns: 1fr;
+    .hero-content {
+        flex-direction: column;
+        gap: 2rem;
+        margin-bottom: 2rem;
     }
 
-    .projects-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .contact-content {
-        grid-template-columns: 1fr;
+    .profile-photo {
+        width: 200px;
+        height: 200px;
     }
 
     .code-window {
         overflow-x: auto;
+        padding: 1rem;
+    }
+
+    .line-numbers {
+        font-size: 0.75rem;
+    }
+
+    .code-content {
+        font-size: 0.8rem;
+    }
+
+    .hero-info h1 {
+        font-size: 2rem;
+    }
+
+    .typing-effect {
+        font-size: 0.9rem;
+    }
+
+    .social-links {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .btn-social {
+        width: 100%;
+        justify-content: center;
+    }
+
+    /* Sections Mobile */
+    .section {
+        padding: 3rem 0;
     }
 
     .section-title {
-        font-size: 1.8rem;
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Timeline Mobile */
+    .timeline {
+        padding-left: 1rem;
+    }
+
+    .timeline-marker {
+        left: -1.25rem;
+    }
+
+    .timeline-content {
+        margin-left: 0.5rem;
+    }
+
+    /* Cards Mobile */
+    .card {
+        padding: 1rem;
+    }
+
+    .card-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+    }
+
+    .card-header h3 {
+        font-size: 1.1rem;
+    }
+
+    /* Grid Mobile */
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    /* Project Cards Mobile */
+    .project-card {
+        padding: 1.5rem;
+    }
+
+    .project-icon {
+        font-size: 2.5rem;
+    }
+
+    .project-card h3 {
+        font-size: 1.1rem;
+    }
+
+    /* Contact Mobile */
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .code-block {
+        padding: 1rem;
+        overflow-x: auto;
+    }
+
+    .code-block code {
+        font-size: 0.85rem;
+    }
+
+    .contact-btn {
+        padding: 1rem;
+    }
+
+    .contact-btn .icon {
+        font-size: 1.5rem;
+    }
+
+    /* Tech Tags Mobile */
+    .tech-tags,
+    .tech-grid {
+        gap: 0.5rem;
+    }
+
+    .tech-tag,
+    .tech-badge {
+        font-size: 0.75rem;
+        padding: 0.25rem 0.5rem;
+    }
+
+    /* Bullet List Mobile */
+    .bullet-list li {
+        font-size: 0.9rem;
+        padding-left: 1.2rem;
     }
 }
 
