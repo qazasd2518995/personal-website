@@ -666,7 +666,8 @@ body {
 /* Responsive Design */
 @media (max-width: 768px) {
     .container {
-        padding: 0 1rem;
+        padding: 0 0.5rem;
+        max-width: 100%;
     }
 
     .nav-menu {
@@ -765,18 +766,18 @@ body {
 
     /* Grid Mobile */
     .grid {
-        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-        gap: 1rem;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
     }
 
     .projects-grid {
-        grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-        gap: 1rem;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
     }
 
     /* Project Cards Mobile */
     .project-card {
-        padding: 1.5rem;
+        padding: 1rem;
     }
 
     .project-icon {
