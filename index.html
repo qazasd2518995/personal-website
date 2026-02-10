@@ -3,166 +3,212 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0a0a0f">
+    <meta name="description" content="CHENG, CHAO-HSIANG - Data Science & NLP Researcher at NTUST">
     <title>CHENG, CHAO-HSIANG | Data Science & NLP Researcher</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Terminal-style Header -->
-    <div class="terminal-header">
-        <div class="terminal-controls">
-            <span class="control red"></span>
-            <span class="control yellow"></span>
-            <span class="control green"></span>
+    <!-- Terminal Top Bar -->
+    <header class="terminal-bar">
+        <div class="terminal-dots">
+            <span class="dot dot--red"></span>
+            <span class="dot dot--yellow"></span>
+            <span class="dot dot--green"></span>
         </div>
-        <div class="terminal-title">cheng@portfolio ~ % </div>
-    </div>
+        <div class="terminal-path">
+            <span class="path-user">cheng</span><span class="path-sep">@</span><span class="path-host">portfolio</span><span class="path-colon">:</span><span class="path-dir">~</span><span class="path-prompt">$</span>
+            <span class="cursor-blink"></span>
+        </div>
+    </header>
 
     <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-container">
-            <div class="logo">
-                <span class="prompt">$</span> CHENG, CHAO-HSIANG
-            </div>
-            <ul class="nav-menu">
-                <li><a href="#about" class="nav-link">./about</a></li>
-                <li><a href="#education" class="nav-link">./education</a></li>
-                <li><a href="#research" class="nav-link">./research</a></li>
-                <li><a href="#projects" class="nav-link">./projects</a></li>
-                <li><a href="#teaching" class="nav-link">./teaching</a></li>
-                <li><a href="#honors" class="nav-link">./honors</a></li>
-                <li><a href="#certifications" class="nav-link">./certifications</a></li>
-                <li><a href="#contact" class="nav-link">./contact</a></li>
-                <li><a href="academic_cv.pdf" class="nav-link" download>./download-cv</a></li>
+    <nav class="nav" id="nav">
+        <div class="nav__inner">
+            <a href="#hero" class="nav__logo">
+                <span class="nav__prompt">~$</span> cheng
+            </a>
+            <button class="nav__toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="3" y1="6" x2="21" y2="6" class="hamburger-top"/>
+                    <line x1="3" y1="12" x2="21" y2="12" class="hamburger-mid"/>
+                    <line x1="3" y1="18" x2="21" y2="18" class="hamburger-bot"/>
+                </svg>
+            </button>
+            <ul class="nav__menu">
+                <li><a href="#about" class="nav__link">about</a></li>
+                <li><a href="#education" class="nav__link">education</a></li>
+                <li><a href="#research" class="nav__link">research</a></li>
+                <li><a href="#projects" class="nav__link">projects</a></li>
+                <li><a href="#experience" class="nav__link">experience</a></li>
+                <li><a href="#honors" class="nav__link">honors</a></li>
+                <li><a href="#contact" class="nav__link">contact</a></li>
+                <li><a href="academic_cv.pdf" class="nav__link nav__link--cta" download>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                    CV
+                </a></li>
             </ul>
         </div>
     </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" id="about">
+    <!-- Hero -->
+    <section class="hero" id="hero">
         <div class="container">
-            <div class="hero-content">
-                <div class="code-window">
-                <div class="line-numbers">
-                    <span>1</span>
-                    <span>2</span>
-                    <span>3</span>
-                    <span>4</span>
-                    <span>5</span>
-                    <span>6</span>
-                    <span>7</span>
-                    <span>8</span>
+            <div class="hero__layout">
+                <div class="hero__text">
+                    <div class="hero__terminal">
+                        <div class="terminal-line">
+                            <span class="t-prompt">$</span> <span class="t-cmd">whoami</span>
+                        </div>
+                        <div class="terminal-output">
+                            <h1 class="hero__name">CHENG, CHAO-HSIANG</h1>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="t-prompt">$</span> <span class="t-cmd">cat role.txt</span>
+                        </div>
+                        <div class="terminal-output">
+                            <p class="hero__role" id="typing-target">Data Science & NLP Researcher</p>
+                        </div>
+                        <div class="terminal-line">
+                            <span class="t-prompt">$</span> <span class="t-cmd">cat interests.json</span>
+                        </div>
+                        <div class="terminal-output">
+                            <pre class="hero__code"><code>{
+  <span class="c-key">"interests"</span>: [
+    <span class="c-str">"Text Mining"</span>,
+    <span class="c-str">"Machine Learning"</span>,
+    <span class="c-str">"Language Acquisition"</span>
+  ],
+  <span class="c-key">"affiliation"</span>: <span class="c-str">"NTUST"</span>,
+  <span class="c-key">"status"</span>: <span class="c-str">"Building with data"</span>
+}</code></pre>
+                        </div>
+                    </div>
+                    <div class="hero__actions">
+                        <a href="https://github.com/qazasd2518995" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                            GitHub
+                        </a>
+                        <a href="mailto:a11317005@mail.ntust.edu.tw" class="btn btn--outline">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
+                            Email
+                        </a>
+                        <a href="tel:+886970733372" class="btn btn--outline">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                            +886-970-733-372
+                        </a>
+                    </div>
                 </div>
-                <pre class="code-content"><code><span class="keyword">const</span> <span class="variable">developer</span> = {
-    <span class="property">name</span>: <span class="string">"CHENG, CHAO-HSIANG"</span>,
-    <span class="property">role</span>: <span class="string">"Data Science & NLP Researcher"</span>,
-    <span class="property">affiliation</span>: <span class="string">"National Taiwan University of Science and Technology"</span>,
-    <span class="property">interests</span>: [<span class="string">"Text Mining"</span>, <span class="string">"Machine Learning"</span>, <span class="string">"Language Acquisition"</span>],
-    <span class="property">contact</span>: <span class="string">"a11317005@mail.ntust.edu.tw"</span>,
-    <span class="property">github</span>: <span class="string">"qazasd2518995"</span>,
-    <span class="property">status</span>: <span class="string">"Building innovative solutions with data 🚀"</span>
-};</code></pre>
-                </div>
-                <div class="profile-section">
-                    <img src="profile.jpg" alt="CHENG, CHAO-HSIANG" class="profile-photo">
-                </div>
-            </div>
-
-            <div class="hero-info">
-                <h1 class="glitch">CHENG, CHAO-HSIANG</h1>
-                <p class="typing-effect">Computational Linguistics Researcher | NLP Enthusiast</p>
-                <div class="social-links">
-                    <a href="https://github.com/qazasd2518995" class="btn-social" target="_blank">
-                        <span class="icon">→</span> GitHub
-                    </a>
-                    <a href="mailto:a11317005@mail.ntust.edu.tw" class="btn-social">
-                        <span class="icon">@</span> Email
-                    </a>
-                    <a href="tel:+886970733372" class="btn-social">
-                        <span class="icon">☎</span> +886-970-733-372
-                    </a>
+                <div class="hero__photo-wrap">
+                    <div class="hero__photo-frame">
+                        <img src="profile.jpg" alt="CHENG, CHAO-HSIANG" class="hero__photo" width="400" height="400" loading="eager">
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section alt-bg">
+    <!-- About -->
+    <section class="section" id="about">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> cat education.txt
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> cat about.md
+            </h2>
+            <div class="about-grid reveal">
+                <div class="about-card">
+                    <div class="about-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                    </div>
+                    <h3 class="about-card__title">Researcher</h3>
+                    <p class="about-card__text">Conducting quantitative research in foreign language acquisition using SEM, IRT, and multilevel modeling at NTUST.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <h3 class="about-card__title">Developer</h3>
+                    <p class="about-card__text">Building interactive tools and research software with Python, R, Next.js and machine learning frameworks.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card__icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg>
+                    </div>
+                    <h3 class="about-card__title">Educator</h3>
+                    <p class="about-card__text">Teaching assistant for ML, text mining, and language acquisition courses. Contributing editor to academic publications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section section--alt" id="education">
+        <div class="container">
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> cat education.log
             </h2>
             <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Bachelor of Arts in Applied Foreign Languages</h3>
-                                <span class="tag">Current</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">B.A. in Applied Foreign Languages</h3>
+                                <p class="timeline__org">National Taiwan University of Science and Technology</p>
                             </div>
-                            <p class="institution">National Taiwan University of Science and Technology (NTUST), Taipei, Taiwan</p>
-                            <p class="date">Sept 2024 - Sept 2026 (Expected)</p>
-                            <div class="details">
-                                <p><strong>Double Major:</strong> Electrical and Computer Engineering</p>
-                                <p><strong>Minor:</strong> Computer Science and Information Engineering</p>
-                                <p><strong>GPA:</strong> 4.28/4.3</p>
-                                <p><strong>Relevant Coursework:</strong> Text Mining and Analysis, Introduction to Information Security, An Overview of Big Data Analysis, Introduction to Data Science, Color Natural Language Processing in Generative AI, Applying Machine Learning to Text Mining, Programming Language, Data Structure</p>
-                            </div>
+                            <span class="badge badge--green">Current</span>
+                        </div>
+                        <p class="timeline__date">Sept 2024 &ndash; Sept 2026 (Expected)</p>
+                        <div class="timeline__details">
+                            <p><strong>Double Major:</strong> Electrical and Computer Engineering</p>
+                            <p><strong>Minor:</strong> Computer Science and Information Engineering</p>
+                            <p><strong>GPA:</strong> 4.28 / 4.3</p>
+                            <p><strong>Coursework:</strong> Text Mining, Information Security, Big Data Analysis, Data Science, NLP in Generative AI, ML for Text Mining, Programming Language, Data Structure</p>
                         </div>
                     </div>
                 </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Exchange Student -- Computer Science and Information Engineering</h3>
-                                <span class="tag">Perfect Score</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">Exchange &mdash; Computer Science & Information Engineering</h3>
+                                <p class="timeline__org">The Catholic University of Korea, Seoul</p>
                             </div>
-                            <p class="institution">The Catholic University of Korea, Seoul, South Korea</p>
-                            <p class="date">Sept 2023 - Dec 2024</p>
-                            <div class="details">
-                                <p><strong>Major:</strong> Computer Science and Information Engineering</p>
-                                <p><strong>GPA:</strong> 4.5/4.5 (Perfect Score)</p>
-                            </div>
+                            <span class="badge badge--blue">4.5/4.5</span>
                         </div>
+                        <p class="timeline__date">Sept 2023 &ndash; Dec 2024</p>
                     </div>
                 </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Exchange Student -- Business Informatics</h3>
-                                <span class="tag">Perfect Score</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">Exchange &mdash; Business Informatics</h3>
+                                <p class="timeline__org">University of Leipzig, Germany</p>
                             </div>
-                            <p class="institution">University of Leipzig, Leipzig, Germany</p>
-                            <p class="date">Mar 2023 - Jun 2023</p>
-                            <div class="details">
-                                <p><strong>Major:</strong> Business Informatics</p>
-                                <p><strong>Language Class:</strong> 1.0/1.0 (Perfect Score)</p>
-                            </div>
+                            <span class="badge badge--blue">1.0/1.0</span>
                         </div>
+                        <p class="timeline__date">Mar 2023 &ndash; Jun 2023</p>
                     </div>
                 </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Associate Degree in English</h3>
-                                <span class="tag">First in Class</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">Associate Degree in English</h3>
+                                <p class="timeline__org">Wenzao Ursuline University of Languages</p>
                             </div>
-                            <p class="institution">Wenzao Ursuline University of Languages, Kaohsiung, Taiwan</p>
-                            <p class="date">Sept 2019 - June 2024</p>
-                            <div class="details">
-                                <p><strong>Minor:</strong> German</p>
-                                <p><strong>GPA:</strong> 4.1/4.3</p>
-                                <p><strong>Relevant Coursework:</strong> Information Technology, Word Processing, Data Processing</p>
-                            </div>
+                            <span class="badge badge--gold">First in Class</span>
+                        </div>
+                        <p class="timeline__date">Sept 2019 &ndash; June 2024</p>
+                        <div class="timeline__details">
+                            <p><strong>Minor:</strong> German</p>
+                            <p><strong>GPA:</strong> 4.1 / 4.3</p>
                         </div>
                     </div>
                 </div>
@@ -170,215 +216,233 @@
         </div>
     </section>
 
-    <!-- Research Experience Section -->
-    <section id="research" class="section">
+    <!-- Research -->
+    <section class="section" id="research">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> ls research/
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> ls -la research/
             </h2>
-            <div class="grid">
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Research Assistant</h3>
-                        <span class="date">2024 - Present</span>
+            <div class="card-grid">
+                <article class="card reveal">
+                    <div class="card__header">
+                        <h3 class="card__title">Research Assistant</h3>
+                        <span class="card__date">2024 &ndash; Present</span>
                     </div>
-                    <p class="institution">Lab of Data Analytics in Human Science, NTUST</p>
-                    <p style="margin-bottom: 1rem;"><a href="https://lab-website-kohl.vercel.app" target="_blank" style="color: var(--accent-primary); text-decoration: none;">→ lab-website-kohl.vercel.app</a></p>
-                    <ul class="bullet-list">
-                        <li>Conducting quantitative research in foreign language acquisition using advanced statistical techniques including Structural Equation Modeling, Item Response Theory, and Multilevel Modeling</li>
-                        <li>Applying machine learning and text mining methodologies to analyze language learning processes and individual differences in language acquisition</li>
-                        <li>Developing interactive educational tools and research software for language acquisition studies</li>
-                        <li>Collaborating on meta-analyses investigating language learning motivation and technology-enhanced language learning</li>
-                        <li>Utilizing R and Python for data analytics, statistical modeling, and research visualization</li>
+                    <p class="card__org">Lab of Data Analytics in Human Science, NTUST</p>
+                    <a href="https://lab-website-kohl.vercel.app" target="_blank" rel="noopener noreferrer" class="card__link">lab-website-kohl.vercel.app
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                    <ul class="card__list">
+                        <li>Quantitative research in foreign language acquisition using SEM, IRT, and multilevel modeling</li>
+                        <li>Applying machine learning and text mining to analyze language learning processes</li>
+                        <li>Developing interactive educational tools and research software</li>
+                        <li>Collaborating on meta-analyses of language learning motivation</li>
                     </ul>
-                </div>
+                </article>
 
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Research Assistant</h3>
-                        <span class="date">Feb 2025 - Sept 2025</span>
+                <article class="card reveal">
+                    <div class="card__header">
+                        <h3 class="card__title">Research Assistant</h3>
+                        <span class="card__date">Feb 2025 &ndash; Sept 2025</span>
                     </div>
-                    <p class="institution">Law & Technology Innovation Center, NTUST</p>
-                    <p style="margin-bottom: 1rem;"><a href="https://www.ltic.ntust.edu.tw" target="_blank" style="color: var(--accent-primary); text-decoration: none;">→ www.ltic.ntust.edu.tw</a></p>
-                    <ul class="bullet-list">
-                        <li>Assisted in analyzing domestic and international geothermal project technical parameters, cost structures, and regulatory mechanisms for the "Legal and Governance Models for Geothermal Energy Development Systems" project</li>
-                        <li>Demonstrated high efficiency in literature screening, database design, and multi-source data integration</li>
-                        <li>Utilized Python to complete statistical summaries and analytical reports, showcasing exceptional logical reasoning and engineering literacy</li>
-                        <li>Participated in the feasibility assessment of health data applications and services, responsible for designing and constructing third-party audit systems, institutional self-verification modules, and data withdrawal and destruction mechanisms</li>
+                    <p class="card__org">Law & Technology Innovation Center, NTUST</p>
+                    <a href="https://www.ltic.ntust.edu.tw" target="_blank" rel="noopener noreferrer" class="card__link">www.ltic.ntust.edu.tw
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                    <ul class="card__list">
+                        <li>Analyzed geothermal project technical parameters, cost structures, and regulatory mechanisms</li>
+                        <li>Designed third-party audit systems and data withdrawal mechanisms for health data</li>
+                        <li>Statistical summaries and analytical reports using Python</li>
                     </ul>
-                </div>
+                </article>
 
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>NSTC Undergraduate Research Project</h3>
-                        <span class="tag">Accepted</span>
+                <article class="card reveal">
+                    <div class="card__header">
+                        <h3 class="card__title">NSTC Undergraduate Research</h3>
+                        <span class="badge badge--green">Accepted</span>
                     </div>
-                    <p class="date">August 2025</p>
-                    <p style="margin-top: 1rem;"><strong>Project:</strong> "Text Mining and Machine Learning in Religious Scriptures: A Data-Driven Analysis of Value Alignment Between the Bible, the Dhammapada, and the Tao Te Ching with Taiwan's Generation Z"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Accepted for competitive undergraduate research funding from the National Science and Technology Council.</p>
-                </div>
+                    <p class="card__date-small">August 2025</p>
+                    <p class="card__desc">Text Mining and Machine Learning in Religious Scriptures: A Data-Driven Analysis of Value Alignment Between the Bible, the Dhammapada, and the Tao Te Ching with Taiwan's Generation Z</p>
+                </article>
 
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>NSTC Undergraduate Research Project</h3>
-                        <span class="tag">Accepted</span>
+                <article class="card reveal">
+                    <div class="card__header">
+                        <h3 class="card__title">NSTC Undergraduate Research</h3>
+                        <span class="badge badge--green">Accepted</span>
                     </div>
-                    <p class="date">August 2025</p>
-                    <p style="margin-top: 1rem;"><strong>Project:</strong> "Digitization and Preservation of Indigenous Language Through Software Development: In the Case of Atayal"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Accepted for competitive research funding focused on indigenous language preservation through technology.</p>
-                </div>
+                    <p class="card__date-small">August 2025</p>
+                    <p class="card__desc">Digitization and Preservation of Indigenous Language Through Software Development: In the Case of Atayal</p>
+                </article>
 
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Contributing Editor</h3>
-                        <span class="date">August 2025</span>
+                <article class="card reveal">
+                    <div class="card__header">
+                        <h3 class="card__title">Contributing Editor</h3>
+                        <span class="card__date">August 2025</span>
                     </div>
-                    <p style="margin-top: 1rem;">Contributed to <em>Text Analysis in Social Sciences: Applications of R</em> by Prof. Wen-Ta Tseng, published by Wu-Nan Book Inc.</p>
-                    <ul class="bullet-list">
-                        <li>Assisted in data verification and proofreading of statistical analyses</li>
-                        <li>Compiled and edited code appendices for R programming examples</li>
-                        <li><a href="https://www.wunan.com.tw/bookdetail?NO=17408" target="_blank" style="color: var(--accent-primary); text-decoration: none;">→ Book Link</a></li>
-                    </ul>
-                </div>
+                    <p class="card__desc">Contributed to <em>Text Analysis in Social Sciences: Applications of R</em> by Prof. Wen-Ta Tseng, published by Wu-Nan Book Inc.</p>
+                    <a href="https://www.wunan.com.tw/bookdetail?NO=17408" target="_blank" rel="noopener noreferrer" class="card__link">Book Link
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                    </a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="section alt-bg">
+    <!-- Projects -->
+    <section class="section section--alt" id="projects">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> cat projects/*.json
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> cat projects/*.json
             </h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-icon">▣</div>
-                    <h3>Machine Learning for Password Strength Assessment</h3>
-                    <p class="project-date">Feb 2025</p>
-                    <p class="project-desc">Developed a Markov model-based password strength assessment system comparing with industry-standard zxcvbn. Implemented 4-gram analysis with Laplace smoothing.</p>
-                    <div class="project-stats">
+            <div class="project-grid">
+                <article class="project reveal">
+                    <div class="project__top">
+                        <svg class="project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                        <a href="https://github.com/qazasd2518995" target="_blank" rel="noopener noreferrer" class="project__ext" aria-label="View project on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        </a>
+                    </div>
+                    <h3 class="project__title">ML Password Strength Assessment</h3>
+                    <p class="project__desc">Markov model-based password strength system comparing with zxcvbn. 4-gram analysis with Laplace smoothing.</p>
+                    <div class="project__stats">
                         <span class="stat">AUC ~0.75</span>
                         <span class="stat">Precision ~60%</span>
                         <span class="stat">Recall ~75%</span>
                     </div>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Python</span>
-                        <span class="tech-tag">Scikit-learn</span>
-                        <span class="tech-tag">Markov Chain</span>
+                    <div class="project__tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">Markov Chain</span>
                     </div>
-                    <a href="https://github.com/qazasd2518995" target="_blank" class="project-link">View Project →</a>
-                </div>
+                </article>
 
-                <div class="project-card">
-                    <div class="project-icon">≡</div>
-                    <h3>Text Mining of Taiwan's Bilingual Education Policy News</h3>
-                    <p class="project-date">Feb 2025</p>
-                    <p class="project-desc">Conducted large-scale text mining analysis on 613 news articles (421,879 words) regarding Taiwan's bilingual education policy using R. Performed sentiment analysis, TF-IDF, and co-occurrence network analysis.</p>
-                    <div class="project-stats">
+                <article class="project reveal">
+                    <div class="project__top">
+                        <svg class="project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                    </div>
+                    <h3 class="project__title">Text Mining: Bilingual Education Policy</h3>
+                    <p class="project__desc">Large-scale text mining on 613 news articles (421,879 words) with sentiment analysis, TF-IDF, and co-occurrence network analysis.</p>
+                    <div class="project__stats">
                         <span class="stat">613 articles</span>
-                        <span class="stat">421,879 words</span>
+                        <span class="stat">421K words</span>
                     </div>
-                    <div class="tech-tags">
-                        <span class="tech-tag">R</span>
-                        <span class="tech-tag">Python Selenium</span>
-                        <span class="tech-tag">OpenAI API</span>
-                        <span class="tech-tag">NLP</span>
+                    <div class="project__tags">
+                        <span class="tag">R</span>
+                        <span class="tag">Selenium</span>
+                        <span class="tag">OpenAI API</span>
+                        <span class="tag">NLP</span>
                     </div>
-                </div>
+                </article>
 
-                <div class="project-card">
-                    <div class="project-icon">◉</div>
-                    <h3>Multimodal Grammar Learning Chatbot with RAG</h3>
-                    <p class="project-date">Jan 2025</p>
-                    <p class="project-desc">Built an intelligent grammar correction chatbot focusing on English article usage, integrating RAG and fine-tuning techniques. Supports file upload and screenshot analysis.</p>
-                    <div class="project-stats">
-                        <span class="stat">Loss: 4 → 0.18</span>
+                <article class="project reveal">
+                    <div class="project__top">
+                        <svg class="project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+                        <a href="https://github.com/qazasd2518995" target="_blank" rel="noopener noreferrer" class="project__ext" aria-label="View project on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        </a>
+                    </div>
+                    <h3 class="project__title">Multimodal Grammar Chatbot with RAG</h3>
+                    <p class="project__desc">Intelligent grammar correction chatbot for English articles, integrating RAG and fine-tuning with file upload and screenshot analysis.</p>
+                    <div class="project__stats">
+                        <span class="stat">Loss: 4 &rarr; 0.18</span>
                         <span class="stat">60 epochs</span>
                     </div>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Gemma3</span>
-                        <span class="tech-tag">LlamaFactory</span>
-                        <span class="tech-tag">PyTorch</span>
-                        <span class="tech-tag">Google Colab</span>
+                    <div class="project__tags">
+                        <span class="tag">Gemma3</span>
+                        <span class="tag">LlamaFactory</span>
+                        <span class="tag">PyTorch</span>
                     </div>
-                    <a href="https://github.com/qazasd2518995" target="_blank" class="project-link">View Project →</a>
-                </div>
+                </article>
 
-                <div class="project-card">
-                    <div class="project-icon">♡</div>
-                    <h3>Instagram Donation Platform</h3>
-                    <p class="project-date">Jan 2025</p>
-                    <p class="project-desc">Industry Collaboration with PSK Cosmetics. Developed an interactive donation system for Taiwan's Whale & Dolphin Association leveraging Instagram engagement (1 like = 1 NTD donation) with automated lottery functionality.</p>
-                    <div class="project-stats">
-                        <span class="stat">Brand Engagement ↑</span>
+                <article class="project reveal">
+                    <div class="project__top">
+                        <svg class="project__icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+                        <a href="https://github.com/qazasd2518995/donation" target="_blank" rel="noopener noreferrer" class="project__ext" aria-label="View project on GitHub">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                        </a>
                     </div>
-                    <div class="tech-tags">
-                        <span class="tech-tag">Next.js</span>
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">MongoDB Atlas</span>
-                        <span class="tech-tag">Facebook Graph API</span>
+                    <h3 class="project__title">Instagram Donation Platform</h3>
+                    <p class="project__desc">Industry collaboration with PSK Cosmetics. Interactive donation system for Taiwan's Whale & Dolphin Association with automated lottery.</p>
+                    <div class="project__stats">
+                        <span class="stat">Brand Engagement &uarr;</span>
                     </div>
-                    <a href="https://github.com/qazasd2518995/donation" target="_blank" class="project-link">View Project →</a>
-                </div>
+                    <div class="project__tags">
+                        <span class="tag">Next.js</span>
+                        <span class="tag">React</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Graph API</span>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Teaching & Work Experience Section -->
-    <section id="teaching" class="section">
+    <!-- Teaching & Experience -->
+    <section class="section" id="experience">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> grep -r "teaching" experience/
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> grep -r "teaching" experience/
             </h2>
             <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Teaching Assistant -- Applying Machine Learning to Text Mining</h3>
-                                <span class="date">Sept 2025 - Present</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">TA &mdash; Applying Machine Learning to Text Mining</h3>
                             </div>
-                            <ul class="bullet-list">
-                                <li>Instructed students in applying machine learning algorithms to text mining applications</li>
-                                <li>Taught implementation of Random Forest and Bayesian models for text classification and analysis</li>
-                                <li>Technologies: Scikit-learn, Random Forest, Naive Bayes, feature engineering for NLP</li>
-                            </ul>
+                            <span class="card__date">Sept 2025 &ndash; Present</span>
+                        </div>
+                        <ul class="card__list">
+                            <li>Instructed students in ML algorithms for text mining applications</li>
+                            <li>Taught Random Forest and Bayesian models for text classification</li>
+                        </ul>
+                        <div class="project__tags">
+                            <span class="tag">Scikit-learn</span>
+                            <span class="tag">Random Forest</span>
+                            <span class="tag">Naive Bayes</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Teaching Assistant -- Language Acquisition</h3>
-                                <span class="date">Mar 2025 - Jun 2025</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">TA &mdash; Language Acquisition</h3>
                             </div>
-                            <ul class="bullet-list">
-                                <li>Taught students to deploy local LLMs and fine-tune open-source models to simulate human language acquisition theories</li>
-                                <li>Demonstrated fine-tuning workflows using LlamaFactory to model cognitive language learning processes</li>
-                                <li>Technologies: Gemma3, LlamaFactory, PyTorch, local LLM deployment</li>
-                            </ul>
+                            <span class="card__date">Mar 2025 &ndash; Jun 2025</span>
+                        </div>
+                        <ul class="card__list">
+                            <li>Taught deploying local LLMs and fine-tuning to simulate language acquisition theories</li>
+                            <li>Demonstrated fine-tuning workflows using LlamaFactory</li>
+                        </ul>
+                        <div class="project__tags">
+                            <span class="tag">Gemma3</span>
+                            <span class="tag">LlamaFactory</span>
+                            <span class="tag">PyTorch</span>
                         </div>
                     </div>
                 </div>
 
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="card">
-                            <div class="card-header">
-                                <h3>Teaching Assistant -- Text Mining and Analysis</h3>
-                                <span class="date">Sept 2024 - Dec 2024</span>
+                <div class="timeline__item reveal">
+                    <div class="timeline__marker"></div>
+                    <div class="timeline__card">
+                        <div class="timeline__header">
+                            <div>
+                                <h3 class="timeline__title">TA &mdash; Text Mining and Analysis</h3>
                             </div>
-                            <ul class="bullet-list">
-                                <li>Instructed students in fundamental text mining workflows and methodologies</li>
-                                <li>Guided hands-on practice in data preprocessing, tokenization, and text analysis techniques</li>
-                                <li>Technologies: R, Python, NLP, text processing pipelines</li>
-                            </ul>
+                            <span class="card__date">Sept 2024 &ndash; Dec 2024</span>
+                        </div>
+                        <ul class="card__list">
+                            <li>Instructed students in text mining workflows and methodologies</li>
+                            <li>Guided hands-on practice in preprocessing, tokenization, and analysis</li>
+                        </ul>
+                        <div class="project__tags">
+                            <span class="tag">R</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">NLP</span>
                         </div>
                     </div>
                 </div>
@@ -386,212 +450,188 @@
         </div>
     </section>
 
-    <!-- Honors & Awards Section -->
-    <section id="honors" class="section">
+    <!-- Honors -->
+    <section class="section section--alt" id="honors">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> cat honors.log
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> cat honors.log
             </h2>
 
-            <h3 style="font-size: 1.5rem; color: var(--accent-primary); margin-bottom: 2rem; font-family: 'Courier New', monospace;">▣ Scholarships</h3>
-            <div class="grid">
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Undergraduate Research Project Scholarship</h3>
-                        <span class="date">Summer 2025</span>
-                    </div>
-                    <p class="institution">Ministry of Science and Technology</p>
-                    <p style="margin-top: 1rem;">Project: "Text Mining and Machine Learning in Religious Scriptures: A Data-Driven Analysis of Value Alignment Between the Bible, the Dhammapada, and the Tao Te Ching with Taiwan's Generation Z"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Competitive research funding awarded to support undergraduate research initiatives.</p>
+            <!-- Competitions -->
+            <h3 class="subsection-title reveal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                Competitions
+            </h3>
+            <div class="honors-grid reveal">
+                <div class="honor-card">
+                    <span class="badge badge--gold">Final Round</span>
+                    <h4 class="honor-card__title">NODASS Ocean Big Data Contest</h4>
+                    <p class="honor-card__org">National Academy of Marine Research, 2025</p>
+                    <p class="honor-card__desc">Optimizing Marine Conservation through Data Mining: MPA Effectiveness Assessment Using eDNA and ML</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Undergraduate Research Project Scholarship</h3>
-                        <span class="date">Summer 2025</span>
-                    </div>
-                    <p class="institution">Ministry of Science and Technology</p>
-                    <p style="margin-top: 1rem;">Project: "Digitization and Preservation of Indigenous Language Through Software Development: In the Case of Atayal"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Competitive research funding for indigenous language preservation through technology.</p>
+                <div class="honor-card">
+                    <span class="badge badge--blue">2nd Place</span>
+                    <h4 class="honor-card__title">4th NTUST UN SDGs Presentation Competition</h4>
+                    <p class="honor-card__org">2025</p>
+                    <p class="honor-card__desc">Mindful Minds &mdash; Developing a Mental and Physical Health Education App</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Academic Excellence Scholarship</h3>
-                        <span class="date">Spring 2025</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Awarded for outstanding academic performance at National Taiwan University of Science and Technology.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Academic Excellence Award for Graduating Students</h3>
-                        <span class="tag">First in Class</span>
-                    </div>
-                    <p class="date">Spring 2024</p>
-                    <p style="margin-top: 1rem;">Ranked first in class among all graduating students at Wenzao Ursuline University of Languages.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Ministry of Education Overseas Exchange Student Financial Assistance Grant</h3>
-                        <span class="date">Spring 2023</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Ministry of Education scholarship for study abroad programs, awarded based on academic excellence and merit.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Academic Excellence Scholarship</h3>
-                        <span class="date">Fall 2022</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Awarded for outstanding academic performance.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Scholarship for Outstanding Conduct and Academic Performance</h3>
-                        <span class="date">Fall 2020</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Recognized for exceptional academic achievement and exemplary conduct.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Scholarship for Outstanding Conduct and Academic Performance</h3>
-                        <span class="date">Spring 2020</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Recognized for exceptional academic achievement and exemplary conduct.</p>
-                </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Academic Excellence Scholarship</h3>
-                        <span class="date">Fall 2019</span>
-                    </div>
-                    <p style="margin-top: 1rem;">Awarded for outstanding academic performance.</p>
+                <div class="honor-card">
+                    <span class="badge badge--green">1st Place</span>
+                    <h4 class="honor-card__title">AIoT Innovation System Training</h4>
+                    <p class="honor-card__org">National Taiwan University, Jul 2025</p>
+                    <p class="honor-card__desc">First place in the Final Project Competition on Artificial Intelligence of Things</p>
                 </div>
             </div>
 
-            <h3 style="font-size: 1.5rem; color: var(--accent-primary); margin: 3rem 0 2rem 0; font-family: 'Courier New', monospace;">★ Competitions</h3>
-            <div class="grid">
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>NODASS Ocean Big Data Contest</h3>
-                        <span class="tag">Final Round</span>
+            <!-- Scholarships -->
+            <h3 class="subsection-title reveal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 2 6 3 6 3s6-1 6-3v-5"/></svg>
+                Scholarships
+            </h3>
+            <div class="scholarship-grid reveal">
+                <div class="scholarship">
+                    <span class="scholarship__year">2025</span>
+                    <div>
+                        <p class="scholarship__name">NSTC Undergraduate Research Scholarship</p>
+                        <p class="scholarship__note">Religious Scriptures Text Mining Project</p>
                     </div>
-                    <p class="institution">National Academy of Marine Research</p>
-                    <p class="date">2025</p>
-                    <p style="margin-top: 1rem;">Project: "Optimizing Marine Conservation through Data Mining: A Comprehensive Assessment of Marine Protected Area Effectiveness in Taiwan's Northeast Waters Using Environmental DNA and Machine Learning Approaches"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Advanced to final round (currently competing).</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>4th NTUST United Nations SDGs Presentation Competition</h3>
-                        <span class="tag">Second Place</span>
+                <div class="scholarship">
+                    <span class="scholarship__year">2025</span>
+                    <div>
+                        <p class="scholarship__name">NSTC Undergraduate Research Scholarship</p>
+                        <p class="scholarship__note">Indigenous Language Digitization Project</p>
                     </div>
-                    <p class="date">2025</p>
-                    <p style="margin-top: 1rem;">Project: "Mindful Minds -- Developing a Mental and Physical Health Education App"</p>
-                    <p style="margin-top: 0.5rem; color: var(--text-secondary);">Awarded second place among all competing teams.</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>AIoT Innovation System Training Program</h3>
-                        <span class="tag">First Place</span>
+                <div class="scholarship">
+                    <span class="scholarship__year">2025</span>
+                    <div>
+                        <p class="scholarship__name">Academic Excellence Scholarship</p>
+                        <p class="scholarship__note">NTUST</p>
                     </div>
-                    <p class="institution">National Taiwan University</p>
-                    <p class="date">Jul 2025</p>
-                    <p style="margin-top: 1rem;">Achieved first place in the Final Project Competition on Artificial Intelligence of Things (AIoT) held on July 18, 2025. Presented to Team Five, competing among five teams in the innovation system training program.</p>
+                </div>
+                <div class="scholarship">
+                    <span class="scholarship__year">2024</span>
+                    <div>
+                        <p class="scholarship__name">Academic Excellence Award for Graduating Students</p>
+                        <p class="scholarship__note">First in Class &mdash; Wenzao Ursuline University</p>
+                    </div>
+                </div>
+                <div class="scholarship">
+                    <span class="scholarship__year">2023</span>
+                    <div>
+                        <p class="scholarship__name">MOE Overseas Exchange Financial Assistance Grant</p>
+                        <p class="scholarship__note">Ministry of Education</p>
+                    </div>
+                </div>
+                <div class="scholarship">
+                    <span class="scholarship__year">2022</span>
+                    <div>
+                        <p class="scholarship__name">Academic Excellence Scholarship</p>
+                    </div>
+                </div>
+                <div class="scholarship">
+                    <span class="scholarship__year">2020</span>
+                    <div>
+                        <p class="scholarship__name">Outstanding Conduct & Academic Performance</p>
+                        <p class="scholarship__note">Fall 2020 & Spring 2020</p>
+                    </div>
+                </div>
+                <div class="scholarship">
+                    <span class="scholarship__year">2019</span>
+                    <div>
+                        <p class="scholarship__name">Academic Excellence Scholarship</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="section alt-bg">
-        <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> ls certifications/
-            </h2>
-            <div class="grid">
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Python Programming</h3>
-                        <span class="date">Jan 2025</span>
+            <!-- Certifications -->
+            <h3 class="subsection-title reveal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+                Certifications
+            </h3>
+            <div class="cert-grid reveal">
+                <div class="cert">
+                    <span class="cert__icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <div>
+                        <p class="cert__name">Python Programming &mdash; NTU</p>
+                        <p class="cert__date">Jan 2025</p>
                     </div>
-                    <p class="institution">National Taiwan University</p>
-                    <p style="margin-top: 1rem;">Successfully completed the Python Programming course at the Information System Training Program in the Department of Computer Science and Information Engineering from January 13, 2025 to January 23, 2025.</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>C++ Programming 101</h3>
-                        <span class="date">Feb 2025</span>
+                <div class="cert">
+                    <span class="cert__icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <div>
+                        <p class="cert__name">C++ Programming 101 &mdash; NTU</p>
+                        <p class="cert__date">Feb 2025</p>
                     </div>
-                    <p class="institution">National Taiwan University</p>
-                    <p style="margin-top: 1rem;">Successfully completed the C++ Programming 101 course at the Information System Training Program in the Department of Computer Science and Information Engineering from November 13, 2024 to January 08, 2025.</p>
                 </div>
-
-                <div class="card hover-lift">
-                    <div class="card-header">
-                        <h3>Artificial Intelligence and Internet of Things (AIoT)</h3>
-                        <span class="date">Jul 2025</span>
+                <div class="cert">
+                    <span class="cert__icon">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                    </span>
+                    <div>
+                        <p class="cert__name">AIoT Practice with Arduino &mdash; NTU</p>
+                        <p class="cert__date">Jul 2025</p>
                     </div>
-                    <p class="institution">National Taiwan University</p>
-                    <p style="margin-top: 1rem;">Successfully completed the Artificial Intelligence and Internet of Things (AIoT) Practice with Arduino course at the Information System Training Program in the Department of Computer Science and Information Engineering from July 18, 2025 to July 07, 2025.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section">
+    <!-- Contact -->
+    <section class="section" id="contact">
         <div class="container">
-            <h2 class="section-title">
-                <span class="prompt">$</span> echo $CONTACT_INFO
+            <h2 class="section__title reveal">
+                <span class="section__prompt">$</span> echo $CONTACT
             </h2>
-            <div class="contact-content">
-                <div class="code-block">
-                    <code>
-{<br>
-&nbsp;&nbsp;<span class="property">"name"</span>: <span class="string">"CHENG, CHAO-HSIANG"</span>,<br>
-&nbsp;&nbsp;<span class="property">"email"</span>: <span class="string">"a11317005@mail.ntust.edu.tw"</span>,<br>
-&nbsp;&nbsp;<span class="property">"phone"</span>: <span class="string">"+886-970-733-372"</span>,<br>
-&nbsp;&nbsp;<span class="property">"github"</span>: <span class="string">"qazasd2518995"</span>,<br>
-&nbsp;&nbsp;<span class="property">"location"</span>: <span class="string">"Taipei, Taiwan"</span>,<br>
-&nbsp;&nbsp;<span class="property">"available"</span>: <span class="keyword">true</span><br>
-}
-                    </code>
+            <div class="contact-layout reveal">
+                <div class="contact-terminal">
+                    <div class="contact-terminal__bar">
+                        <span class="dot dot--red"></span>
+                        <span class="dot dot--yellow"></span>
+                        <span class="dot dot--green"></span>
+                        <span class="contact-terminal__title">contact.json</span>
+                    </div>
+                    <pre class="contact-terminal__code"><code>{
+  <span class="c-key">"name"</span>: <span class="c-str">"CHENG, CHAO-HSIANG"</span>,
+  <span class="c-key">"email"</span>: <span class="c-str">"a11317005@mail.ntust.edu.tw"</span>,
+  <span class="c-key">"phone"</span>: <span class="c-str">"+886-970-733-372"</span>,
+  <span class="c-key">"github"</span>: <span class="c-str">"qazasd2518995"</span>,
+  <span class="c-key">"location"</span>: <span class="c-str">"Taipei, Taiwan"</span>,
+  <span class="c-key">"available"</span>: <span class="c-bool">true</span>
+}</code></pre>
                 </div>
                 <div class="contact-links">
-                    <a href="mailto:a11317005@mail.ntust.edu.tw" class="contact-btn">
-                        <span class="icon">@</span>
+                    <a href="mailto:a11317005@mail.ntust.edu.tw" class="contact-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 01-2.06 0L2 7"/></svg>
                         <div>
                             <strong>Email</strong>
-                            <p>a11317005@mail.ntust.edu.tw</p>
+                            <span>a11317005@mail.ntust.edu.tw</span>
                         </div>
                     </a>
-                    <a href="https://github.com/qazasd2518995" target="_blank" class="contact-btn">
-                        <span class="icon">→</span>
+                    <a href="https://github.com/qazasd2518995" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
                         <div>
                             <strong>GitHub</strong>
-                            <p>@qazasd2518995</p>
+                            <span>@qazasd2518995</span>
                         </div>
                     </a>
-                    <a href="tel:+886970733372" class="contact-btn">
-                        <span class="icon">☎</span>
+                    <a href="tel:+886970733372" class="contact-card">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
                         <div>
                             <strong>Phone</strong>
-                            <p>+886-970-733-372</p>
+                            <span>+886-970-733-372</span>
                         </div>
                     </a>
-                    <a href="academic_cv.pdf" class="contact-btn" download>
-                        <span class="icon">↓</span>
+                    <a href="academic_cv.pdf" class="contact-card" download>
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                         <div>
                             <strong>Download CV</strong>
-                            <p>PDF Format</p>
+                            <span>PDF Format</span>
                         </div>
                     </a>
                 </div>
@@ -602,12 +642,8 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 CHENG, CHAO-HSIANG. All rights reserved.</p>
-                <p class="footer-note">
-                    <span class="prompt">$</span> Built with code and data
-                </p>
-            </div>
+            <p class="footer__copy">&copy; 2025 CHENG, CHAO-HSIANG</p>
+            <p class="footer__note"><span class="section__prompt">$</span> echo "Built with code and data"</p>
         </div>
     </footer>
 
