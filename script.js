@@ -1,6 +1,8 @@
 const toggle = document.querySelector('.menu');
 const bar = document.querySelector('.bar');
 const nav = document.querySelector('#navigation');
+const cvPicker = document.querySelector('.cv-picker');
+const cvToggle = cvPicker.querySelector('summary');
 const narrow = matchMedia('(max-width: 52rem)');
 
 function setMenu(open) {
@@ -11,19 +13,33 @@ function setMenu(open) {
 
 toggle.hidden = false;
 toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') === 'false'));
+cvToggle.addEventListener('click', () => setMenu(false));
 document.addEventListener('click', event => {
-  if (!bar.contains(event.target) || event.target.closest('a')) setMenu(false);
+  const link = event.target.closest('a');
+  if (!bar.contains(event.target) || link) setMenu(false);
+  if (link && cvPicker.contains(link)) cvToggle.focus({ preventScroll: true });
+  if (!cvPicker.contains(event.target) || link) cvPicker.open = false;
+});
+cvPicker.addEventListener('focusout', event => {
+  if (event.relatedTarget && !cvPicker.contains(event.relatedTarget)) cvPicker.open = false;
 });
 bar.addEventListener('focusout', event => {
   if (event.relatedTarget && !bar.contains(event.relatedTarget)) setMenu(false);
 });
 document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+  if (event.key !== 'Escape') return;
+  if (cvPicker.open) {
+    cvPicker.open = false;
+    cvToggle.focus();
+  } else if (toggle.getAttribute('aria-expanded') === 'true') {
     setMenu(false);
     toggle.focus();
   }
 });
-narrow.addEventListener('change', () => setMenu(false));
+narrow.addEventListener('change', () => {
+  setMenu(false);
+  cvPicker.open = false;
+});
 
 const links = Array.from(nav.querySelectorAll('a'));
 const targets = links.map(link => document.getElementById(link.hash.slice(1)));

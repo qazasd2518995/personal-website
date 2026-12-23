@@ -1,4 +1,4 @@
-/* Browser print layout only. The downloadable academic_cv.pdf is built separately with LaTeX. */
+/* Browser print layout only. Both downloadable CVs are built separately with LaTeX. */
 @font-face { font-family: "DM Sans"; src: url("fonts/dm-sans.woff2"); }
 @font-face { font-family: "DM Sans"; font-style: italic; src: url("fonts/dm-sans-italic.woff2"); }
 @font-face { font-family: Newsreader; src: url("fonts/newsreader.woff2"); }

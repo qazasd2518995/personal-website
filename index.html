@@ -53,9 +53,22 @@
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
-      <a class="cv-link" href="academic_cv.pdf" download="Justin_Cheng_CV.pdf" aria-label="Download CV (PDF)">
-        <svg class="icon" aria-hidden="true"><use href="#download"/></svg>CV
-      </a>
+      <details class="cv-picker">
+        <summary class="cv-link" aria-label="Download CV">
+          CV<svg class="icon small" aria-hidden="true" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="cv-options">
+          <p>Download CV <span>PDF · 2 pages</span></p>
+          <a href="academic_cv.pdf" download="Justin_Cheng_Academic_CV.pdf">
+            <span>Academic CV<small>Research, teaching &amp; awards</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+          </a>
+          <a href="industry_cv.pdf" download="Justin_Cheng_Industry_CV.pdf">
+            <span>Industry CV<small>Experience &amp; technical projects</small></span>
+            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+          </a>
+        </div>
+      </details>
     </div>
   </header>
   <main>
