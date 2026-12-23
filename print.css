@@ -1,0 +1,48 @@
+/* The downloadable CV uses the same manuscript list and career entries as the website.
+   Rebuild with WeasyPrint 68.1 using "weasyprint --pdf-tags index.html academic_cv.pdf". */
+@font-face { font-family: "DM Sans"; src: url("fonts/dm-sans.woff2"); }
+@font-face { font-family: Newsreader; src: url("fonts/newsreader.woff2"); }
+@page {
+  size: A4;
+  margin: 16mm 17mm 17mm;
+  @bottom-left {
+    content: "Justin Cheng    /    justin-cheng.com";
+    font: 9pt "DM Sans", sans-serif;
+    color: #546983;
+  }
+  @bottom-right {
+    content: counter(page) "   /   " counter(pages);
+    font: 9pt "DM Sans", sans-serif;
+    color: #546983;
+  }
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, ul { margin: 0; }
+body { font: 10.6pt/1.38 "DM Sans", sans-serif; color: #10213d; }
+.topbar, .skip, svg, .summary, .portrait, .actions, footer, .byline { display: none; }
+a { color: #174bbf; text-decoration: none; }
+h1, h2 { font-family: Newsreader, Georgia, serif; line-height: 1.05; font-weight: 600; }
+h1 { font-size: 35pt; letter-spacing: -.9pt; }
+.field { font-weight: 600; font-size: 13pt; color: #174bbf; margin: 2pt 0 4pt; }
+.contact-details { font-size: 10pt; }
+.profile { margin-top: 10pt; }
+section + section { margin-top: 17pt; }
+h2 { font-size: 20pt; border-top: .7pt solid #bccce2; padding-top: 12pt; margin-bottom: 8pt; }
+h3 { font-size: 11.5pt; font-weight: 700; line-height: 1.23; }
+p { color: #354963; }
+#research h2::after { content: "     /     Manuscripts under review"; font: 600 11pt "DM Sans", sans-serif; white-space: pre; color: #174bbf; }
+.status { display: none; }
+.papers { padding-left: 14pt; }
+.papers li { padding-left: 4pt; margin-bottom: 6pt; break-inside: avoid; }
+.papers li::marker { color: #174bbf; }
+article { break-inside: avoid; }
+article + article { margin-top: 9pt; }
+article p, .skills p + p { margin-top: 2pt; }
+#projects h3::after { content: "  ↗"; font-size: 10pt; }
+#experience { break-before: page; margin-top: 0; }
+#experience h2 { border: 0; padding-top: 0; }
+.date { float: right; font-size: 9.6pt; margin: 0 0 0 8pt; color: #546983; }
+.org { font-weight: 500; }
+#experience .org { margin: 1pt 0; }
+#education h3 { font-size: 11pt; }
+#education article + article, #honors article + article { margin-top: 8pt; }
