@@ -1,0 +1,16 @@
+{
+  "headers": [
+    {
+      "source": "/academic_cv.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"Justin_Cheng_Academic_CV.pdf\"" }
+      ]
+    },
+    {
+      "source": "/industry_cv.pdf",
+      "headers": [
+        { "key": "Content-Disposition", "value": "inline; filename=\"Justin_Cheng_Industry_CV.pdf\"" }
+      ]
+    }
+  ]
+}
