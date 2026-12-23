@@ -31,11 +31,14 @@ section + section { margin-top: 17pt; }
 h2 { font-size: 20pt; border-top: .7pt solid #bccce2; padding-top: 12pt; margin-bottom: 8pt; }
 h3 { font-size: 11.5pt; font-weight: 700; line-height: 1.23; }
 p { color: #354963; }
-#research h2::after { content: "     /     Manuscripts under review"; font: 600 11pt "DM Sans", sans-serif; white-space: pre; color: #174bbf; }
-.status { display: none; }
+#research .chapter { border-top: .7pt solid #bccce2; padding-top: 12pt; margin-bottom: 8pt; }
+#research h2 { display: inline; padding: 0; border: 0; }
+.status { display: inline; font: 600 11pt "DM Sans", sans-serif; color: #174bbf; }
+.status::before { content: "     /     "; white-space: pre; }
 .papers { padding-left: 14pt; }
 .papers li { padding-left: 4pt; margin-bottom: 6pt; break-inside: avoid; }
-.papers cite { display: block; font-size: 9.8pt; color: #354963; }
+.review { font-size: 9.8pt; color: #354963; }
+.review span { margin-left: 8pt; color: #174bbf; font-size: 9pt; font-weight: 500; }
 .papers li::marker { color: #174bbf; }
 article { break-inside: avoid; }
 article + article { margin-top: 9pt; }

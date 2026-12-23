@@ -105,10 +105,12 @@ h1 { font-size: clamp(4.4rem, 7.3vw, 6.8rem); font-weight: 495; letter-spacing: 
   position: relative; padding-left: 2.5rem; font-size: clamp(1.2rem, 1.6vw, 1.41rem);
   line-height: 1.38; font-weight: 515; letter-spacing: -.02em; text-wrap: pretty;
 }
-.papers cite {
-  display: block; margin-top: .4rem; color: var(--muted);
+.review {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: .26rem 1rem;
+  margin-top: .4rem; color: var(--muted);
   font-size: 1rem; font-weight: 450; letter-spacing: normal;
 }
+.review span { color: var(--blue); font-size: .92rem; font-weight: 550; }
 .papers li::before {
   content: ""; position: absolute; left: 0; top: .16em; width: 1.45rem; height: 1.45rem;
   background: center / contain no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231a56bb' stroke-width='1.55' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M5 2h9l5 5v14a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1ZM13 2v6h6M8 12h7m-7 4h5'/%3E%3C/svg%3E");
@@ -196,6 +198,7 @@ footer { background: #e6f0ff; padding: 4.5rem 0 1.7rem; }
   .actions { justify-content: center; gap: 1.5rem; margin-top: 1.4rem; }
   h2 { font-size: 2.35rem; }
   .papers li { font-size: 1.12rem; padding-left: 1.85rem; }
+  .review { flex-direction: column; }
   .papers li::before { width: 1.1rem; height: 1.1rem; }
   .papers li + li, .entries article + article { padding-top: 1.25rem; margin-top: 1.25rem; }
   .papers li + li::before { top: calc(1.25rem + .16em); }
