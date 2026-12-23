@@ -1,6 +1,7 @@
 /* The downloadable CV uses the same manuscript list and career entries as the website.
    Rebuild with WeasyPrint 68.1 using "weasyprint --pdf-tags index.html academic_cv.pdf". */
 @font-face { font-family: "DM Sans"; src: url("fonts/dm-sans.woff2"); }
+@font-face { font-family: "DM Sans"; font-style: italic; src: url("fonts/dm-sans-italic.woff2"); }
 @font-face { font-family: Newsreader; src: url("fonts/newsreader.woff2"); }
 @page {
   size: A4;
@@ -34,6 +35,7 @@ p { color: #354963; }
 .status { display: none; }
 .papers { padding-left: 14pt; }
 .papers li { padding-left: 4pt; margin-bottom: 6pt; break-inside: avoid; }
+.papers cite { display: block; font-size: 9.8pt; color: #354963; }
 .papers li::marker { color: #174bbf; }
 article { break-inside: avoid; }
 article + article { margin-top: 9pt; }

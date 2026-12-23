@@ -7,6 +7,13 @@
   font-display: swap;
 }
 @font-face {
+  font-family: "DM Sans";
+  font-style: italic;
+  font-weight: 100 1000;
+  src: url("fonts/dm-sans-italic.woff2") format("woff2");
+  font-display: swap;
+}
+@font-face {
   font-family: Newsreader;
   font-style: normal;
   font-weight: 200 800;
@@ -97,6 +104,10 @@ h1 { font-size: clamp(4.4rem, 7.3vw, 6.8rem); font-weight: 495; letter-spacing: 
 .papers li {
   position: relative; padding-left: 2.5rem; font-size: clamp(1.2rem, 1.6vw, 1.41rem);
   line-height: 1.38; font-weight: 515; letter-spacing: -.02em; text-wrap: pretty;
+}
+.papers cite {
+  display: block; margin-top: .4rem; color: var(--muted);
+  font-size: 1rem; font-weight: 450; letter-spacing: normal;
 }
 .papers li::before {
   content: ""; position: absolute; left: 0; top: .16em; width: 1.45rem; height: 1.45rem;
